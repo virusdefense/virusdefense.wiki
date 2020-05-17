@@ -13,7 +13,9 @@
 - **Cadence**:
   a float indicating the interval, in seconds, between attacks.
 - **Health damage**:
-  An integer that indicates how many lives the player loses if the enemy crosses the last line of defense.
+  an integer that indicates how many lives the player loses if the enemy crosses the last line of defense.
+- **Coins**:
+  an integer describing the number of coins drop by the enemy.
   
 Example description of an enemy.
 
@@ -24,6 +26,7 @@ Example description of an enemy.
   "speed": 5.0,
   "trial_damage": 0.4,
   "cadence": 0.5,
-  "health_damage": 1
+  "health_damage": 1,
+  "coins": 1
 }
 ```
