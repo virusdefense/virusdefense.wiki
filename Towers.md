@@ -1,6 +1,6 @@
 # Towers
 
-## towers type
+## Towers type
 
 The game provides two main types of defensive towers:
 
