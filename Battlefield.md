@@ -19,9 +19,9 @@ Each cell can take **one and only one** of the following values:
 - `-`
   indicates a non-playable cell.
 
-Within the same level there can be multiple S and D cells.
+Within the same level there can be multiple `S` and `D` cells.
 
-Since the defensive towers occupy a $2x2$ surface the T cells must be arranged in $2x2$ blocks.
+Since the defensive towers occupy a 2x2 surface the `T` cells must be arranged in 2x2 blocks.
 
 Example of a battlefield in text format.
 
