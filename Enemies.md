@@ -30,3 +30,10 @@ Example description of an enemy.
   "coins": 1
 }
 ```
+
+## Rules of engagement
+
+The enemy must attack the nearest warrior not yet engaged in a duel.
+In case there are no unengaged warriors, the enemy must continue the route.
+
+Once an warrior has been engaged, the enemy can't continue on his route until the duel ends.
