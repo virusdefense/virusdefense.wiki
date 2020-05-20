@@ -9,7 +9,7 @@ The game provides two main types of defensive towers:
 - Air attack:
   these towers allow you to hit enemies from above.
   - Light: targets a single enemy.
-  - Heavy: targets a portion of the battlefield.
+  - Heavy: targets a portion of the battlefield and inflicts damage on everyone, and **only**, the enemies in that portion of the field.
 
 ### Ground attack parameters
 
