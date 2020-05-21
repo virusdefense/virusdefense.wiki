@@ -12,3 +12,7 @@
   allows the player to see if he has the special attack available.
 - **Inventory**:
   allows the player to know what consumable resources he has at his disposal.
+- **Store**:
+  allows the player to access the store without having to leave the level.
+- **Pause menu**:
+  allows the player to pause the game.
